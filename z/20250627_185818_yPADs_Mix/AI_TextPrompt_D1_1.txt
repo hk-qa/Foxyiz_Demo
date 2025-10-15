@@ -1,0 +1,1 @@
+Error in xTextPrompt: API request failed with status 400: {"code":"Client specified an invalid argument","error":"Incorrect API key provided: re***ey. You can obtain an API key from https://console.x.ai."}

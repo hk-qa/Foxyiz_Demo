@@ -1,0 +1,38 @@
+Module,Action,Doc,Input,Output
+UI,xOpenBrowser,Open browser instance,browser_type,Browser opened
+UI,xNavigate,Navigate to URL,url,Navigated to URL
+UI,xType,Type text into element,text;locator,Text entered
+UI,xGetText,Get text from element,locator,Text content
+UI,xClick,Click on element,locator,Clicked element
+UI,xSelectDropdown,Select dropdown option,locator;value,Selected value
+UI,xWaitFor,Wait for element visibility,locator,Element found
+UI,xCloseBrowser,Close browser instance,,Browser closed
+UI,xIsChecked,Check if checkbox is checked,locator,Checked/Unchecked
+UI,xDragAndDrop,Drag and drop element,source_locator;target_locator,Drag and drop successful
+UI,xUploadFile,Upload file using input,locator;file_path,File uploaded
+UI,xGetCurrentUrl,Get current page URL,,URL string
+UI,xGetTitle,Get page title,,Title string
+UI,xHandleAlert,Handle alert (accept/dismiss/send text),action,Alert action result
+UI,xHover,Hover over an element,locator,Hovered over element
+UI,xSendKeys,Send keys to an element,locator;key,Sent key status
+UI,xContextClick,Perform right-click on element,locator,Context click performed
+API,xGet,Send GET request,base_url;endpoint,Status code
+API,xPost,Send POST request,base_url;endpoint;payload_path,Status code
+API,xPut,Send PUT request,base_url;endpoint;payload_path,Status code
+API,xDelete,Send DELETE request,base_url;endpoint,Status code
+API,xGetStatusCode,Send GET request and return status code,base_url;endpoint,Status code
+API,xGetResponse,Send GET request and return full response,base_url;endpoint,Response content
+API,xGetKey,Send GET request and extract key from JSON response,base_url;endpoint;key,Key value
+API,xPostStatusCode,Send POST request and return status code,base_url;endpoint;payload_path,Status code
+API,xPostResponse,Send POST request and return full response,base_url;endpoint;payload_path,Response content
+API,xPostKey,Send POST request and extract key from JSON response,base_url;endpoint;payload_path;key,Key value
+Math,xAdd,Add numbers,v1;v2,Sum
+Math,xMinus,Subtract numbers,v1;v2,Difference
+Math,xMultiply,Multiply numbers,v1;v2,Product
+Math,xDiv,Divide numbers,v1;v2,Quotient
+Math,xCompare,Compare values,v1;v2,Pass/Fail
+Math,xPower,Raise number to power,v1;v2,Result
+Math,xModulo,Modulo operation,v1;v2,Remainder
+Math,xRound,Round number,number;places,Rounded value
+AI,xTextPrompt,Send text prompt to AI,api_endpoint;api_key;prompt,AI response
+AI,xContextPrompt,Send context prompt with file to AI,api_endpoint;api_key;file_path;prompt,AI response

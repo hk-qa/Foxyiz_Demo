@@ -1,0 +1,23 @@
+PlanId,StepId,StepInfo,ActionType,ActionName,Input,Output,Expected
+Cog_Login,1,Open Browser,xUI,xOpenBrowser,firefox,,Browser opened
+Cog_Login,2,Navigate to URL,xUI,xNavigate,cog_url,,Navigated to URL
+Cog_Login,3,Type Email,xUI,xType,email;email_xpath,,Text entered
+Cog_Login,4,Type Password,xUI,xType,password;password_xpath,,Text entered
+Cog_Login,5,Click Login,xUI,xClick,login_button_xpath,,Clicked element
+Cog_Login,6,Wait for Dashboard,xUI,xWaitFor,dashboard_xpath,,Element found
+Cog_Login,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM
+Cog_AddContact,1,Login Reuse,xReuse,Cog_Login,,,
+Cog_AddContact,2,Click Contacts Menu,xUI,xClick,contacts_menu_xpath,,Clicked element
+Cog_AddContact,3,Click New Contact,xUI,xClick,new_contact_button_xpath,,Clicked element
+Cog_AddContact,4,Type First Name,xUI,xType,first_name;first_name_xpath,,Text entered
+Cog_AddContact,5,Type Last Name,xUI,xType,last_name;last_name_xpath,,Text entered
+Cog_AddContact,6,Click Save,xUI,xClick,save_button_xpath,,Clicked element
+Cog_AddContact,7,Wait for Contact View,xUI,xWaitFor,contact_header_xpath,,Element found
+Cog_AddContact,8,Verify Contact Name,xUI,xGetText,contact_header_xpath,expected_contact_name,John Doe
+Cog_AddContact,9,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Cog_Logout,1,Login Reuse,xReuse,Cog_Login,,,
+Cog_Logout,2,Open User Menu,xUI,xClick,user_menu_xpath,,Clicked element
+Cog_Logout,3,Click Logout,xUI,xClick,logout_button_xpath,,Clicked element
+Cog_Logout,4,Close Browser,xUI,xCloseBrowser,,,Browser closed
+
+

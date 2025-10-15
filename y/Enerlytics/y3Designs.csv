@@ -1,0 +1,76 @@
+Type,DataName,D1,D2,D3
+UI,ener_base_url,https://app--enerlytics-e4e9a8be.base44.app,https://app--enerlytics-e4e9a8be.base44.app,https://app--enerlytics-e4e9a8be.base44.app
+UI,ener_login_path,/login,/login,/login
+UI,ener_components_path,/Components,/Components,/Components
+UI,ener_browser,chrome,firefox,safari
+UI,ener_chrome_browser,chrome,chrome,chrome
+UI,ener_firefox_browser,firefox,firefox,firefox
+UI,ener_safari_browser,safari,safari,safari
+UI,ener_login_form,xpath==//form,xpath==//form,xpath==//form
+UI,ener_email_field,xpath==//input[@name='email'],xpath==//input[@name='email'],xpath==//input[@name='email']
+UI,ener_password_field,xpath==//input[@name='password'],xpath==//input[@name='password'],xpath==//input[@name='password']
+UI,ener_signin_button,xpath==//button[text()='Sign in'],xpath==//button[text()='Sign in'],xpath==//button[text()='Sign in']
+UI,ener_dashboard_element,xpath==//div[contains(text(),'Dashboard')],xpath==//div[contains(text(),'Dashboard')],xpath==//div[contains(text(),'Dashboard')]
+UI,ener_error_message,xpath==//div[contains(text(),'Invalid email or password')],xpath==//div[contains(text(),'Invalid email or password')],xpath==//div[contains(text(),'Invalid email or password')]
+UI,ener_signup_link,xpath==//button[contains(text(),'Sign up')],xpath==//button[contains(text(),'Sign up')],xpath==//button[contains(text(),'Sign up')]
+UI,ener_signup_form,xpath==//form,xpath==//form,xpath==//form
+UI,ener_signup_email_field,xpath==//input[@name='email'],xpath==//input[@name='email'],xpath==//input[@name='email']
+UI,ener_signup_password_field,xpath==//input[@name='password'],xpath==//input[@name='password'],xpath==//input[@name='password']
+UI,ener_signup_confirm_field,xpath==//input[@name='confirmPassword'],xpath==//input[@name='confirmPassword'],xpath==//input[@name='confirmPassword']
+UI,ener_create_account_button,xpath==//button[text()='Create account'],xpath==//button[text()='Create account'],xpath==//button[text()='Create account']
+UI,ener_verification_form,xpath==//div[contains(text(),'Verify your email')],xpath==//div[contains(text(),'Verify your email')],xpath==//div[contains(text(),'Verify your email')]
+UI,ener_verification_heading,xpath==//h2[text()='Verify your email'],xpath==//h2[text()='Verify your email'],xpath==//h2[text()='Verify your email']
+UI,ener_forgot_password_link,xpath==//button[text()='Forgot password?'],xpath==//button[text()='Forgot password?'],xpath==//button[text()='Forgot password?']
+UI,ener_forgot_password_form,xpath==//form,xpath==//form,xpath==//form
+UI,ener_reset_email_field,xpath==//input[@name='email'],xpath==//input[@name='email'],xpath==//input[@name='email']
+UI,ener_send_reset_button,xpath==//button[text()='Send reset link'],xpath==//button[text()='Send reset link'],xpath==//button[text()='Send reset link']
+UI,ener_reset_success_message,xpath==//div[contains(text(),'Reset link sent')],xpath==//div[contains(text(),'Reset link sent')],xpath==//div[contains(text(),'Reset link sent')]
+UI,ener_google_oauth_button,xpath==//button[contains(text(),'Continue with Google')],xpath==//button[contains(text(),'Continue with Google')],xpath==//button[contains(text(),'Continue with Google')]
+UI,ener_google_oauth_page,xpath==//div[contains(text(),'Sign in')],xpath==//div[contains(text(),'Sign in')],xpath==//div[contains(text(),'Sign in')]
+UI,ener_google_signin_heading,xpath==//h1[text()='Sign in'],xpath==//h1[text()='Sign in'],xpath==//h1[text()='Sign in']
+UI,ener_logo,xpath==//img[@alt='Enerlytics logo'],xpath==//img[@alt='Enerlytics logo'],xpath==//img[@alt='Enerlytics logo']
+UI,ener_welcome_heading,xpath==//h1[text()='Welcome to Enerlytics'],xpath==//h1[text()='Welcome to Enerlytics'],xpath==//h1[text()='Welcome to Enerlytics']
+UI,ener_mobile_width,375,375,375
+UI,ener_mobile_height,667,667,667
+UI,ener_tablet_width,768,768,768
+UI,ener_tablet_height,1024,1024,1024
+UI,ener_desktop_width,1920,1920,1920
+UI,ener_desktop_height,1080,1080,1080
+UI,ener_aria_labeled_elements,xpath==//input[@aria-label],xpath==//input[@aria-label],xpath==//input[@aria-label]
+UI,ener_form_element,xpath==//form,xpath==//form,xpath==//form
+UI,ener_validation_error,xpath==//div[contains(text(),'Invalid email or password')],xpath==//div[contains(text(),'Invalid email or password')],xpath==//div[contains(text(),'Invalid email or password')]
+UI,ener_email_field_focused,xpath==//input[@name='email'][@focus],xpath==//input[@name='email'][@focus],xpath==//input[@name='email'][@focus]
+UI,ener_password_field_focused,xpath==//input[@name='password'][@focus],xpath==//input[@name='password'][@focus],xpath==//input[@name='password'][@focus]
+UI,ener_tab_key,Tab,Tab,Tab
+UI,ener_copy_shortcut,Control+c,Control+c,Control+c
+UI,ener_paste_shortcut,Control+v,Control+v,Control+v
+UI,ener_http_url,http://app--enerlytics-e4e9a8be.base44.app,http://app--enerlytics-e4e9a8be.base44.app,http://app--enerlytics-e4e9a8be.base44.app
+UI,ener_https_url,https://app--enerlytics-e4e9a8be.base44.app,https://app--enerlytics-e4e9a8be.base44.app,https://app--enerlytics-e4e9a8be.base44.app
+UI,ener_login_url,https://app--enerlytics-e4e9a8be.base44.app/login,https://app--enerlytics-e4e9a8be.base44.app/login,https://app--enerlytics-e4e9a8be.base44.app/login
+UI,ener_page_title,Enerlytics,Enerlytics,Enerlytics
+UI,ener_security_headers,xpath==//meta[@http-equiv='X-Frame-Options'],xpath==//meta[@http-equiv='X-Frame-Options'],xpath==//meta[@http-equiv='X-Frame-Options']
+UI,ener_expected_headers,X-Frame-Options,X-Frame-Options,X-Frame-Options
+UI,ener_max_load_time,5000,5000,5000
+UI,ener_max_network_requests,50,50,50
+TestData,ener_test_email,test@example.com,test@example.com,test@example.com
+TestData,ener_test_password,TestPassword123!,TestPassword123!,TestPassword123!
+TestData,ener_invalid_email,invalid@example.com,invalid@example.com,invalid@example.com
+TestData,ener_invalid_password,wrongpassword,wrongpassword,wrongpassword
+TestData,ener_signup_email,newuser@example.com,newuser@example.com,newuser@example.com
+TestData,ener_signup_password,NewPassword123!,NewPassword123!,NewPassword123!
+TestData,ener_signup_confirm_password,NewPassword123!,NewPassword123!,NewPassword123!
+TestData,ener_reset_email,reset@example.com,reset@example.com,reset@example.com
+TestData,ener_invalid_email_format,invalid-email,invalid-email,invalid-email
+TestData,ener_xss_payload,<script>alert('XSS')</script>,<script>alert('XSS')</script>,<script>alert('XSS')</script>
+TestData,ener_sql_payload,' OR '1'='1,' OR '1'='1,' OR '1'='1
+Performance,performance_timer,timer1,timer1,timer1
+Performance,performance_result,result1,result1,result1
+Performance,load_timer,load_timer1,load_timer1,load_timer1
+Performance,load_result,load_result1,load_result1,load_result1
+Performance,network_monitor,network_monitor1,network_monitor1,network_monitor1
+Performance,network_count,network_count1,network_count1,network_count1
+Security,security_status,https_enforced,https_enforced,https_enforced
+Security,xss_protection_status,protected,protected,protected
+Security,sql_injection_status,protected,protected,protected
+Security,https_status,https_redirect,https_redirect,https_redirect
+Security,security_headers_status,headers_present,headers_present,headers_present

@@ -1,0 +1,9 @@
+{
+  "configs": ["y/yPADs_Math.json", "y/yPADs_Mix.json", "y/yPADs_Cogmento.json"],
+  "drivers": 
+	{"chrome": "x/chromedriver.exe",
+        "firefox": "x/geckodriver.exe",
+        "edge": "x/msedgedriver.exe"},
+  "thread_count": 4,
+  "timeout": 6
+}

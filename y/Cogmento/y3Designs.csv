@@ -1,0 +1,21 @@
+Type,DataName,D1,D2,D3
+UI,cog_url,https://ui.cogmento.com/?lang=en,,
+UI,email,kkarthikqe@gmail.com,,
+UI,password,[PASSWORD_PLACEHOLDER],,
+UI,email_xpath,xpath==//input[@name='email'],,
+UI,password_xpath,xpath==//input[@name='password'],,
+UI,login_button_xpath,xpath==//div[text()='Login'],,
+UI,dashboard_xpath,xpath==//div[contains(string(), 'Dashboard')],,
+UI,contacts_menu_xpath,xpath==//span[text()='Contacts'],,
+UI,new_contact_button_xpath,xpath==//button[text()='Create'],,
+UI,first_name_xpath,xpath==//input[@name='first_name'],,
+UI,last_name_xpath,xpath==//input[@name='last_name'],,
+UI,save_button_xpath,xpath==//button[text()='Save'],,
+UI,contact_header_xpath,xpath==//div[@class='ui header item mb5 light-black'],,
+UI,first_name,John,,
+UI,last_name,Doe,,
+UI,expected_contact_name,John Doe,,
+UI,user_menu_xpath,xpath==//div[@role='listbox'],,
+UI,logout_button_xpath,xpath==//span[text()='Log Out'],,
+
+

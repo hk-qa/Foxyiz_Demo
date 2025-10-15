@@ -1,0 +1,9 @@
+{
+  "input_files": {
+    "yPlans": ["y/Cogmento/y1Plans.csv"],
+    "yActions": ["y/Cogmento/y2Actions.csv"],
+    "yDesigns": ["y/Cogmento/y3Designs.csv"]
+  }
+}
+
+

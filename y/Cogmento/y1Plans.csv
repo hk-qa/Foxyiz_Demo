@@ -1,0 +1,6 @@
+PlanId,PlanName,DesignId,Run,Tags,Output
+Cog_Login,Verify_Cog_Login,D1,Y,UI,login_status
+Cog_AddContact,Verify_Cog_AddContact,D1,Y,UI,contact_added
+Cog_Logout,Verify_Cog_Logout,D1,Y,UI,logout_status
+
+

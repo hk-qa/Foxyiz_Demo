@@ -1,0 +1,1 @@
+Error in xWaitFor: Message: Given xpath expression ""//div[contains(string(), 'Dashboard')]"" is invalid: TypeError: Document.evaluate: Result type mismatch; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception

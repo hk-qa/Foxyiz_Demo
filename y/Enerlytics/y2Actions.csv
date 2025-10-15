@@ -1,0 +1,164 @@
+PlanId,StepId,StepInfo,ActionType,ActionName,Input,Output,Expected
+Ener_Login,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_Login,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_Login,3,Wait for Login Form,xUI,xWaitFor,ener_login_form,,Element found
+Ener_Login,4,Type Email,xUI,xType,ener_test_email;ener_email_field,,Text entered
+Ener_Login,5,Type Password,xUI,xType,ener_test_password;ener_password_field,,Text entered
+Ener_Login,6,Click Sign In,xUI,xClick,ener_signin_button,,Clicked element
+Ener_Login,7,Wait for Dashboard,xUI,xWaitFor,ener_dashboard_element,,Element found
+Ener_Login,8,Verify Login Success,xUI,xGetText,ener_dashboard_element,login_status,Welcome to Enerlytics
+Ener_Login,9,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_InvalidLogin,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_InvalidLogin,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_InvalidLogin,3,Type Invalid Email,xUI,xType,ener_invalid_email;ener_email_field,,Text entered
+Ener_InvalidLogin,4,Type Invalid Password,xUI,xType,ener_invalid_password;ener_password_field,,Text entered
+Ener_InvalidLogin,5,Click Sign In,xUI,xClick,ener_signin_button,,Clicked element
+Ener_InvalidLogin,6,Wait for Error Message,xUI,xWaitFor,ener_error_message,,Element found
+Ener_InvalidLogin,7,Verify Error Message,xUI,xGetText,ener_error_message,invalid_login_error,Invalid email or password
+Ener_InvalidLogin,8,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_SignUp,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_SignUp,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_SignUp,3,Click Sign Up Link,xUI,xClick,ener_signup_link,,Clicked element
+Ener_SignUp,4,Wait for Sign Up Form,xUI,xWaitFor,ener_signup_form,,Element found
+Ener_SignUp,5,Type Email,xUI,xType,ener_signup_email;ener_signup_email_field,,Text entered
+Ener_SignUp,6,Type Password,xUI,xType,ener_signup_password;ener_signup_password_field,,Text entered
+Ener_SignUp,7,Type Confirm Password,xUI,xType,ener_signup_confirm_password;ener_signup_confirm_field,,Text entered
+Ener_SignUp,8,Click Create Account,xUI,xClick,ener_create_account_button,,Clicked element
+Ener_SignUp,9,Wait for Email Verification,xUI,xWaitFor,ener_verification_form,,Element found
+Ener_SignUp,10,Verify Email Verification Page,xUI,xGetText,ener_verification_heading,signup_status,Verify your email
+Ener_SignUp,11,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_ForgotPassword,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_ForgotPassword,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_ForgotPassword,3,Click Forgot Password,xUI,xClick,ener_forgot_password_link,,Clicked element
+Ener_ForgotPassword,4,Wait for Forgot Password Form,xUI,xWaitFor,ener_forgot_password_form,,Element found
+Ener_ForgotPassword,5,Type Email,xUI,xType,ener_reset_email;ener_reset_email_field,,Text entered
+Ener_ForgotPassword,6,Click Send Reset Link,xUI,xClick,ener_send_reset_button,,Clicked element
+Ener_ForgotPassword,7,Verify Reset Link Sent,xUI,xGetText,ener_reset_success_message,forgot_password_status,Reset link sent
+Ener_ForgotPassword,8,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_GoogleOAuth,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_GoogleOAuth,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_GoogleOAuth,3,Click Google OAuth Button,xUI,xClick,ener_google_oauth_button,,Clicked element
+Ener_GoogleOAuth,4,Wait for Google OAuth Redirect,xUI,xWaitFor,ener_google_oauth_page,,Element found
+Ener_GoogleOAuth,5,Verify Google OAuth Page,xUI,xGetText,ener_google_signin_heading,google_oauth_redirect,Sign in
+Ener_GoogleOAuth,6,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_Navigation,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_Navigation,2,Navigate to Protected Page,xUI,xNavigate,ener_base_url;ener_components_path,,Navigated to URL
+Ener_Navigation,3,Verify Redirect to Login,xUI,xWaitFor,ener_login_form,,Element found
+Ener_Navigation,4,Verify Login Page URL,xUI,xGetCurrentUrl,navigation_status,ener_login_url,Contains login
+Ener_Navigation,5,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_UIElements,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_UIElements,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_UIElements,3,Verify Logo,xUI,xWaitFor,ener_logo,,Element found
+Ener_UIElements,4,Verify Welcome Heading,xUI,xGetText,ener_welcome_heading,ui_elements_status,Welcome to Enerlytics
+Ener_UIElements,5,Verify Email Field,xUI,xWaitFor,ener_email_field,,Element found
+Ener_UIElements,6,Verify Password Field,xUI,xWaitFor,ener_password_field,,Element found
+Ener_UIElements,7,Verify Sign In Button,xUI,xWaitFor,ener_signin_button,,Element found
+Ener_UIElements,8,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_Responsive,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_Responsive,2,Set Mobile Viewport,xUI,xSetViewport,ener_mobile_width;ener_mobile_height,,Viewport set
+Ener_Responsive,3,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_Responsive,4,Verify Mobile Layout,xUI,xWaitFor,ener_login_form,,Element found
+Ener_Responsive,5,Set Tablet Viewport,xUI,xSetViewport,ener_tablet_width;ener_tablet_height,,Viewport set
+Ener_Responsive,6,Verify Tablet Layout,xUI,xWaitFor,ener_login_form,,Element found
+Ener_Responsive,7,Set Desktop Viewport,xUI,xSetViewport,ener_desktop_width;ener_desktop_height,,Viewport set
+Ener_Responsive,8,Verify Desktop Layout,xUI,xWaitFor,ener_login_form,,Element found
+Ener_Responsive,9,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_Security,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_Security,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_Security,3,Check HTTPS,xUI,xGetCurrentUrl,security_status,ener_https_url,Contains https
+Ener_Security,4,Check Security Headers,xUI,xGetResponseHeaders,ener_security_headers,,Headers retrieved
+Ener_Security,5,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_Performance,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_Performance,2,Start Performance Timer,xUI,xStartTimer,performance_timer,,Timer started
+Ener_Performance,3,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_Performance,4,Wait for Page Load,xUI,xWaitFor,ener_login_form,,Element found
+Ener_Performance,5,End Performance Timer,xUI,xEndTimer,performance_timer;performance_result,,Timer ended
+Ener_Performance,6,Verify Load Time,xUI,xAssertLessThan,performance_result;ener_max_load_time,performance_status,Load time acceptable
+Ener_Performance,7,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_Accessibility,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_Accessibility,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_Accessibility,3,Check Page Title,xUI,xGetTitle,accessibility_status,ener_page_title,Enerlytics
+Ener_Accessibility,4,Check ARIA Labels,xUI,xWaitFor,ener_aria_labeled_elements,,Element found
+Ener_Accessibility,5,Check Form Structure,xUI,xWaitFor,ener_form_element,,Element found
+Ener_Accessibility,6,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_FormValidation,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_FormValidation,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_FormValidation,3,Submit Empty Form,xUI,xClick,ener_signin_button,,Clicked element
+Ener_FormValidation,4,Wait for Validation Error,xUI,xWaitFor,ener_validation_error,,Element found
+Ener_FormValidation,5,Verify Validation Message,xUI,xGetText,ener_validation_error,validation_status,Invalid email or password
+Ener_FormValidation,6,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_ErrorHandling,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_ErrorHandling,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_ErrorHandling,3,Type Invalid Email Format,xUI,xType,ener_invalid_email_format;ener_email_field,,Text entered
+Ener_ErrorHandling,4,Type Password,xUI,xType,ener_test_password;ener_password_field,,Text entered
+Ener_ErrorHandling,5,Submit Form,xUI,xClick,ener_signin_button,,Clicked element
+Ener_ErrorHandling,6,Wait for Error,xUI,xWaitFor,ener_error_message,,Element found
+Ener_ErrorHandling,7,Verify Error Handling,xUI,xGetText,ener_error_message,error_handling_status,Invalid email or password
+Ener_ErrorHandling,8,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_BrowserCompatibility,1,Open Chrome Browser,xUI,xOpenBrowser,ener_chrome_browser,,Browser opened
+Ener_BrowserCompatibility,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_BrowserCompatibility,3,Verify Chrome Compatibility,xUI,xWaitFor,ener_login_form,,Element found
+Ener_BrowserCompatibility,4,Close Chrome Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_BrowserCompatibility,5,Open Firefox Browser,xUI,xOpenBrowser,ener_firefox_browser,,Browser opened
+Ener_BrowserCompatibility,6,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_BrowserCompatibility,7,Verify Firefox Compatibility,xUI,xWaitFor,ener_login_form,,Element found
+Ener_BrowserCompatibility,8,Close Firefox Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_BrowserCompatibility,9,Open Safari Browser,xUI,xOpenBrowser,ener_safari_browser,,Browser opened
+Ener_BrowserCompatibility,10,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_BrowserCompatibility,11,Verify Safari Compatibility,xUI,xWaitFor,ener_login_form,,Element found
+Ener_BrowserCompatibility,12,Close Safari Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_KeyboardNavigation,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_KeyboardNavigation,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_KeyboardNavigation,3,Press Tab Key,xUI,xPressKey,ener_tab_key,,Key pressed
+Ener_KeyboardNavigation,4,Verify Email Field Focus,xUI,xWaitFor,ener_email_field_focused,,Element found
+Ener_KeyboardNavigation,5,Press Tab Key Again,xUI,xPressKey,ener_tab_key,,Key pressed
+Ener_KeyboardNavigation,6,Verify Password Field Focus,xUI,xWaitFor,ener_password_field_focused,,Element found
+Ener_KeyboardNavigation,7,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_CopyPaste,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_CopyPaste,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_CopyPaste,3,Type Text in Email Field,xUI,xType,ener_test_email;ener_email_field,,Text entered
+Ener_CopyPaste,4,Select All Text,xUI,xSelectAll,ener_email_field,,Text selected
+Ener_CopyPaste,5,Copy Text,xUI,xCopy,ener_copy_shortcut,,Text copied
+Ener_CopyPaste,6,Clear Field,xUI,xClear,ener_email_field,,Field cleared
+Ener_CopyPaste,7,Paste Text,xUI,xPaste,ener_paste_shortcut,,Text pasted
+Ener_CopyPaste,8,Verify Copy Paste,xUI,xGetValue,ener_email_field;copy_paste_status,ener_test_email,Text matches
+Ener_CopyPaste,9,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_LoadTime,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_LoadTime,2,Start Load Timer,xUI,xStartTimer,load_timer,,Timer started
+Ener_LoadTime,3,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_LoadTime,4,Wait for Page Load,xUI,xWaitFor,ener_login_form,,Element found
+Ener_LoadTime,5,End Load Timer,xUI,xEndTimer,load_timer;load_result,,Timer ended
+Ener_LoadTime,6,Verify Load Time,xUI,xAssertLessThan,load_result;ener_max_load_time,load_time_status,Load time acceptable
+Ener_LoadTime,7,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_NetworkRequests,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_NetworkRequests,2,Start Network Monitoring,xUI,xStartNetworkMonitoring,network_monitor,,Monitoring started
+Ener_NetworkRequests,3,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_NetworkRequests,4,Wait for Page Load,xUI,xWaitFor,ener_login_form,,Element found
+Ener_NetworkRequests,5,Stop Network Monitoring,xUI,xStopNetworkMonitoring,network_monitor;network_count,,Monitoring stopped
+Ener_NetworkRequests,6,Verify Network Requests,xUI,xAssertLessThan,network_count;ener_max_network_requests,network_status,Network requests acceptable
+Ener_NetworkRequests,7,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_XSSProtection,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_XSSProtection,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_XSSProtection,3,Type XSS Payload,xUI,xType,ener_xss_payload;ener_email_field,,Text entered
+Ener_XSSProtection,4,Type Password,xUI,xType,ener_test_password;ener_password_field,,Text entered
+Ener_XSSProtection,5,Submit Form,xUI,xClick,ener_signin_button,,Clicked element
+Ener_XSSProtection,6,Wait for Error,xUI,xWaitFor,ener_error_message,,Element found
+Ener_XSSProtection,7,Verify XSS Protection,xUI,xGetText,ener_error_message,xss_protection_status,Invalid email or password
+Ener_XSSProtection,8,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_SQLInjection,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_SQLInjection,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_SQLInjection,3,Type SQL Injection Payload,xUI,xType,ener_sql_payload;ener_email_field,,Text entered
+Ener_SQLInjection,4,Type Password,xUI,xType,ener_test_password;ener_password_field,,Text entered
+Ener_SQLInjection,5,Submit Form,xUI,xClick,ener_signin_button,,Clicked element
+Ener_SQLInjection,6,Wait for Error,xUI,xWaitFor,ener_error_message,,Element found
+Ener_SQLInjection,7,Verify SQL Injection Protection,xUI,xGetText,ener_error_message,sql_injection_status,Invalid email or password
+Ener_SQLInjection,8,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_HTTPSEnforcement,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_HTTPSEnforcement,2,Navigate to HTTP URL,xUI,xNavigate,ener_http_url,,Navigated to URL
+Ener_HTTPSEnforcement,3,Check HTTPS Redirect,xUI,xGetCurrentUrl,https_status,ener_https_url,Contains https
+Ener_HTTPSEnforcement,4,Close Browser,xUI,xCloseBrowser,,,Browser closed
+Ener_SecurityHeaders,1,Open Browser,xUI,xOpenBrowser,ener_browser,,Browser opened
+Ener_SecurityHeaders,2,Navigate to Login Page,xUI,xNavigate,ener_base_url;ener_login_path,,Navigated to URL
+Ener_SecurityHeaders,3,Get Response Headers,xUI,xGetResponseHeaders,ener_security_headers,,Headers retrieved
+Ener_SecurityHeaders,4,Verify Security Headers,xUI,xAssertContains,ener_security_headers;ener_expected_headers,security_headers_status,Security headers present
+Ener_SecurityHeaders,5,Close Browser,xUI,xCloseBrowser,,,Browser closed

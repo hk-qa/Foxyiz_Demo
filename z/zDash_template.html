@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Foxyiz Test Dashboard - {{PlanName}}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { text-align: center; }
+        .summary-section { display: flex; justify-content: space-around; margin-bottom: 20px; }
+        .summary-box { background-color: #333; color: white; padding: 10px; border-radius: 5px; width: 45%; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .pass { color: green; }
+        .fail { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Foxyiz Test Dashboard - {{PlanName}}</h1>
+
+    <div class="summary-section">
+        <div class="summary-box">
+            <h2>Plans Summary</h2>
+            <!-- SUMMARY_DATA_PLANS -->
+        </div>
+        <div class="summary-box">
+            <h2>Actions Summary</h2>
+            <!-- SUMMARY_DATA_ACTIONS -->
+        </div>
+    </div>
+
+    <h2>Plans</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>DesignId</th>
+                <th>PlanId</th>
+                <th>Output</th>
+                <th>Result</th>
+                <th>Time (s)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- PLANS_DATA -->
+        </tbody>
+    </table>
+
+    <h2>Actions</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>DesignId</th>
+                <th>PlanId</th>
+                <th>StepId</th>
+                <th>StepInfo</th>
+                <th>ActionType</th>
+                <th>ActionName</th>
+                <th>Input</th>
+                <th>Output</th>
+                <th>Expected</th>
+                <th>Result</th>
+                <th>TimeTaken (s)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- ACTIONS_DATA -->
+        </tbody>
+    </table>
+</body>
+</html>

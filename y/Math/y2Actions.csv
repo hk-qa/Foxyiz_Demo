@@ -1,0 +1,7 @@
+PlanId,StepId,StepInfo,ActionType,ActionName,Input,Output,Expected
+Math_Addition,1,Verify_Math_Addition,xMath,xAdd,v1;v2,vAdd,vAdd
+Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,v1;v2,vMul,276
+Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,v1;v2,vMul,276
+Math_Division,1,Verify_Math_Division,xMath,xDiv,v1;v2,vDiv,vDiv
+Math_Area,1,Square radius,xMath,xMultiply,v1;v1,vTemp,
+Math_Area,2,Multiple res with pi,xMath,xMultiply,vTemp;vPi,vArea,vArea

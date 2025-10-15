@@ -1,0 +1,363 @@
+DesignId,PlanId,StepId,StepInfo,ActionType,ActionName,Input,Output,Expected,Result,Time,TimeTaken
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,Math_Area,1,Square radius,xMath,xMultiply,12;12,144.0,,Pass1,0,0.001733541488647461
+D1,Math_Area,2,Multiple res with pi,xMath,xMultiply,144.0;3.14,452.16,452.16,Pass1,0,0.00087738037109375
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,Math_Area,1,Square radius,xMath,xMultiply,12;12,144.0,,Pass1,0,0.001733541488647461
+D1,Math_Area,2,Multiple res with pi,xMath,xMultiply,144.0;3.14,452.16,452.16,Pass1,0,0.00087738037109375
+D2,Math_Area,1,Square radius,xMath,xMultiply,200;200,40000.0,,Pass1,0,0.0007839202880859375
+D2,Math_Area,2,Multiple res with pi,xMath,xMultiply,40000.0;3.14,125600.0,12845,Fail1,0,0.0010073184967041016
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,Math_Area,1,Square radius,xMath,xMultiply,12;12,144.0,,Pass1,0,0.001733541488647461
+D1,Math_Area,2,Multiple res with pi,xMath,xMultiply,144.0;3.14,452.16,452.16,Pass1,0,0.00087738037109375
+D2,Math_Area,1,Square radius,xMath,xMultiply,200;200,40000.0,,Pass1,0,0.0007839202880859375
+D2,Math_Area,2,Multiple res with pi,xMath,xMultiply,40000.0;3.14,125600.0,12845,Fail1,0,0.0010073184967041016
+D1,API_PetGet,1,Get pet by ID,xAPI,xGet,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.6077919006347656
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,Math_Area,1,Square radius,xMath,xMultiply,12;12,144.0,,Pass1,0,0.001733541488647461
+D1,Math_Area,2,Multiple res with pi,xMath,xMultiply,144.0;3.14,452.16,452.16,Pass1,0,0.00087738037109375
+D2,Math_Area,1,Square radius,xMath,xMultiply,200;200,40000.0,,Pass1,0,0.0007839202880859375
+D2,Math_Area,2,Multiple res with pi,xMath,xMultiply,40000.0;3.14,125600.0,12845,Fail1,0,0.0010073184967041016
+D1,API_PetGet,1,Get pet by ID,xAPI,xGet,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.6077919006347656
+D1,API_PetAdd,1,Add new pet,xAPI,xPost,https://petstore.swagger.io/v2;/pet;/y/API/addPet.json,200,200,Pass1,0,0.6590278148651123
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,Math_Area,1,Square radius,xMath,xMultiply,12;12,144.0,,Pass1,0,0.001733541488647461
+D1,Math_Area,2,Multiple res with pi,xMath,xMultiply,144.0;3.14,452.16,452.16,Pass1,0,0.00087738037109375
+D2,Math_Area,1,Square radius,xMath,xMultiply,200;200,40000.0,,Pass1,0,0.0007839202880859375
+D2,Math_Area,2,Multiple res with pi,xMath,xMultiply,40000.0;3.14,125600.0,12845,Fail1,0,0.0010073184967041016
+D1,API_PetGet,1,Get pet by ID,xAPI,xGet,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.6077919006347656
+D1,API_PetAdd,1,Add new pet,xAPI,xPost,https://petstore.swagger.io/v2;/pet;/y/API/addPet.json,200,200,Pass1,0,0.6590278148651123
+D1,API_PetDelete,1,Delete pet by ID,xAPI,xDelete,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.3441770076751709
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,Math_Area,1,Square radius,xMath,xMultiply,12;12,144.0,,Pass1,0,0.001733541488647461
+D1,Math_Area,2,Multiple res with pi,xMath,xMultiply,144.0;3.14,452.16,452.16,Pass1,0,0.00087738037109375
+D2,Math_Area,1,Square radius,xMath,xMultiply,200;200,40000.0,,Pass1,0,0.0007839202880859375
+D2,Math_Area,2,Multiple res with pi,xMath,xMultiply,40000.0;3.14,125600.0,12845,Fail1,0,0.0010073184967041016
+D1,API_PetGet,1,Get pet by ID,xAPI,xGet,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.6077919006347656
+D1,API_PetAdd,1,Add new pet,xAPI,xPost,https://petstore.swagger.io/v2;/pet;/y/API/addPet.json,200,200,Pass1,0,0.6590278148651123
+D1,API_PetDelete,1,Delete pet by ID,xAPI,xDelete,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.3441770076751709
+D1,API_UserGet,1,Get user by ID,xAPI,xGet,https://reqres.in/api;/users/1,401,200,Fail1,0,0.4831392765045166
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,Math_Area,1,Square radius,xMath,xMultiply,12;12,144.0,,Pass1,0,0.001733541488647461
+D1,Math_Area,2,Multiple res with pi,xMath,xMultiply,144.0;3.14,452.16,452.16,Pass1,0,0.00087738037109375
+D2,Math_Area,1,Square radius,xMath,xMultiply,200;200,40000.0,,Pass1,0,0.0007839202880859375
+D2,Math_Area,2,Multiple res with pi,xMath,xMultiply,40000.0;3.14,125600.0,12845,Fail1,0,0.0010073184967041016
+D1,API_PetGet,1,Get pet by ID,xAPI,xGet,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.6077919006347656
+D1,API_PetAdd,1,Add new pet,xAPI,xPost,https://petstore.swagger.io/v2;/pet;/y/API/addPet.json,200,200,Pass1,0,0.6590278148651123
+D1,API_PetDelete,1,Delete pet by ID,xAPI,xDelete,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.3441770076751709
+D1,API_UserGet,1,Get user by ID,xAPI,xGet,https://reqres.in/api;/users/1,401,200,Fail1,0,0.4831392765045166
+D1,API_UsersGet,1,Get all users,xAPI,xGet,https://reqres.in/api;/users/1,401,200,Fail1,0,0.6724123954772949
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,Math_Area,1,Square radius,xMath,xMultiply,12;12,144.0,,Pass1,0,0.001733541488647461
+D1,Math_Area,2,Multiple res with pi,xMath,xMultiply,144.0;3.14,452.16,452.16,Pass1,0,0.00087738037109375
+D2,Math_Area,1,Square radius,xMath,xMultiply,200;200,40000.0,,Pass1,0,0.0007839202880859375
+D2,Math_Area,2,Multiple res with pi,xMath,xMultiply,40000.0;3.14,125600.0,12845,Fail1,0,0.0010073184967041016
+D1,API_PetGet,1,Get pet by ID,xAPI,xGet,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.6077919006347656
+D1,API_PetAdd,1,Add new pet,xAPI,xPost,https://petstore.swagger.io/v2;/pet;/y/API/addPet.json,200,200,Pass1,0,0.6590278148651123
+D1,API_PetDelete,1,Delete pet by ID,xAPI,xDelete,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.3441770076751709
+D1,API_UserGet,1,Get user by ID,xAPI,xGet,https://reqres.in/api;/users/1,401,200,Fail1,0,0.4831392765045166
+D1,API_UsersGet,1,Get all users,xAPI,xGet,https://reqres.in/api;/users/1,401,200,Fail1,0,0.6724123954772949
+D1,API_UserCreate,1,Create new user,xAPI,xPost,https://reqres.in/api;/users;/y/API/addUser.json;Bearer valid_token,401,201,Fail1,0,0.49933314323425293
+D1,UI_AddContact,1,Open Browser,xUI,xOpenBrowser,firefox,Browser opened,Browser opened,Pass1,0,12.158257246017456
+D1,UI_AddContact,2,Navigate to URL,xUI,xNavigate,https://ui.cogmento.com/?lang=en,Error in xNavigate: Message: Navigation timed out after 6000 ms,Navigated to URL,Fail2,0,6.052462577819824
+D1,UI_AddContact,3,Type Email,xUI,xType,kkarthikqe@gmail.com;xpath==//input[@name='email'],Text entered,Text entered,Pass1,0,4.689841985702515
+D1,UI_AddContact,4,Type Password,xUI,xType,Test123$;xpath==//input[@name='password'],Text entered,Text entered,Pass1,0,0.25217318534851074
+D1,UI_AddContact,5,Click Login,xUI,xClick,xpath==//div[text()='Login'],Clicked element,Clicked element,Pass1,0,0.7339580059051514
+D1,UI_AddContact,6,Wait for Dashboard,xUI,xWaitFor,"xpath==""//div[contains(string(), 'Dashboard')]""","Error in xWaitFor: Message: Given xpath expression """"//div[contains(string(); 'Dashboard')]"""" is invalid: TypeError: Document.evaluate: Resu [Link to UI_AddContact_D1_6.txt]",Element found,Fail2,0,0.012546300888061523
+D1,UI_AddContact,7,Verify Title,xUI,xGetTitle,,Cogmento CRM,Cogmento CRM,Pass1,0,0.010725975036621094
+D1,UI_AddContact,2,Click Contacts Menu,xUI,xClick,xpath==//span[text()='Contacts'],Clicked element,Clicked element,Pass1,0,3.7147021293640137
+D1,UI_AddContact,3,Click New Contact,xUI,xClick,xpath==//button[text()='Create'],Clicked element,Clicked element,Pass1,0,0.4877445697784424
+D1,UI_AddContact,4,Type First Name,xUI,xType,John;xpath==//input[@name='first_name'],Text entered,Text entered,Pass1,0,0.1683206558227539
+D1,UI_AddContact,5,Type Last Name,xUI,xType,Doe;xpath==//input[@name='last_name'],Text entered,Text entered,Pass1,0,0.11736178398132324
+D1,UI_AddContact,6,Click Save,xUI,xClick,xpath==//button[text()='Save'],Clicked element,Clicked element,Pass1,0,0.34834885597229004
+D1,UI_AddContact,7,Wait for Save Completion,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.04203224182128906
+D1,UI_AddContact,8,Wait for Contact View,xUI,xWaitFor,xpath==//div[@class='ui header item mb5 light-black'],Element found,Element found,Pass1,0,0.32582640647888184
+D1,UI_AddContact,9,Verify Contact Name,xUI,xGetText,xpath==//div[@class='ui header item mb5 light-black'],John Doe,John Doe,Pass1,0,0.08072543144226074
+D1,UI_AddContact,10,Close Browser,xUI,xCloseBrowser,,Browser closed,Browser closed,Pass1,0,3.5978925228118896
+D1,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,12;23,35.0,34,Fail1,0,0.0009214878082275391
+D2,Math_Addition,1,Verify_Math_Addition,xMath,xAdd,200;300,500.0,500,Pass1,0,0.007823467254638672
+D1,Math_Multiplication,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0008594989776611328
+D1,Math_Power,1,Verify_Math_Multiplication,xMath,xMultiply,12;23,276.0,276,Pass1,0,0.0006601810455322266
+D1,Math_Division,1,Verify_Math_Division,xMath,xDiv,12;23,0.5217391304347826,0.521739,Pass1,0,0.0007081031799316406
+D1,Math_Area,1,Square radius,xMath,xMultiply,12;12,144.0,,Pass1,0,0.001733541488647461
+D1,Math_Area,2,Multiple res with pi,xMath,xMultiply,144.0;3.14,452.16,452.16,Pass1,0,0.00087738037109375
+D2,Math_Area,1,Square radius,xMath,xMultiply,200;200,40000.0,,Pass1,0,0.0007839202880859375
+D2,Math_Area,2,Multiple res with pi,xMath,xMultiply,40000.0;3.14,125600.0,12845,Fail1,0,0.0010073184967041016
+D1,API_PetGet,1,Get pet by ID,xAPI,xGet,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.6077919006347656
+D1,API_PetAdd,1,Add new pet,xAPI,xPost,https://petstore.swagger.io/v2;/pet;/y/API/addPet.json,200,200,Pass1,0,0.6590278148651123
+D1,API_PetDelete,1,Delete pet by ID,xAPI,xDelete,https://petstore.swagger.io/v2;/pet/1,200,200,Pass1,0,0.3441770076751709
+D1,API_UserGet,1,Get user by ID,xAPI,xGet,https://reqres.in/api;/users/1,401,200,Fail1,0,0.4831392765045166
+D1,API_UsersGet,1,Get all users,xAPI,xGet,https://reqres.in/api;/users/1,401,200,Fail1,0,0.6724123954772949
+D1,API_UserCreate,1,Create new user,xAPI,xPost,https://reqres.in/api;/users;/y/API/addUser.json;Bearer valid_token,401,201,Fail1,0,0.49933314323425293
+D1,AI_TextPrompt,1,Send text prompt,xAI,xTextPrompt,https://api.x.ai/v1;replace_wtih_APIKey;How many pounds is 77kgs,"Error in xTextPrompt: API request failed with status 400: {""code"":""Client specified an invalid argument"";""error"":""Incorrect API key provided [Link to AI_TextPrompt_D1_1.txt]",,Fail2,0,0.28180599212646484

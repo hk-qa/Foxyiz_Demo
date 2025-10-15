@@ -1,0 +1,7 @@
+{
+  "input_files": {
+    "yPlans": ["y/Enerlytics/y1Plans.csv"],
+    "yActions": ["y/Enerlytics/y2Actions.csv"],
+    "yDesigns": ["y/Enerlytics/y3Designs.csv"]
+  }
+}

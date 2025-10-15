@@ -1,0 +1,128 @@
+PlanId,StepId,StepInfo,ActionType,ActionName,Input,Output,Expected
+EMS_Login,1,Open Browser,xUI,xOpenBrowser,ems_browser,,Browser opened
+EMS_Login,2,Navigate to EMS Login,xUI,xNavigate,ems_base_url;ems_login_path,,Navigated to URL
+EMS_Login,3,Wait for Login Form,xUI,xWaitFor,ems_login_form,,Element found
+EMS_Login,4,Type Admin Username,xUI,xType,ems_admin_user;ems_username_field,,Text entered
+EMS_Login,5,Type Admin Password,xUI,xType,ems_admin_password;ems_password_field,,Text entered
+EMS_Login,6,Click Login Button,xUI,xClick,ems_login_button,,Clicked element
+EMS_Login,7,Wait for Dashboard,xUI,xWaitFor,ems_dashboard_element,,Element found
+EMS_Login,8,Verify Login Success,xUI,xGetText,ems_dashboard_heading,login_status,Energy Management System
+EMS_Login,9,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_InvalidLogin,1,Open Browser,xUI,xOpenBrowser,ems_browser,,Browser opened
+EMS_InvalidLogin,2,Navigate to EMS Login,xUI,xNavigate,ems_base_url;ems_login_path,,Navigated to URL
+EMS_InvalidLogin,3,Type Invalid Username,xUI,xType,ems_invalid_user;ems_username_field,,Text entered
+EMS_InvalidLogin,4,Type Invalid Password,xUI,xType,ems_invalid_password;ems_password_field,,Text entered
+EMS_InvalidLogin,5,Click Login Button,xUI,xClick,ems_login_button,,Clicked element
+EMS_InvalidLogin,6,Wait for Error Message,xUI,xWaitFor,ems_error_message,,Element found
+EMS_InvalidLogin,7,Verify Error Message,xUI,xGetText,ems_error_message,invalid_login_error,Invalid credentials
+EMS_InvalidLogin,8,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_Dashboard,1,Login Reuse,xReuse,EMS_Login,,,
+EMS_Dashboard,2,Verify Dashboard Elements,xUI,xWaitFor,ems_dashboard_widgets,,Element found
+EMS_Dashboard,3,Verify Energy Overview,xUI,xGetText,ems_energy_overview,dashboard_status,Energy Overview
+EMS_Dashboard,4,Verify System Status,xUI,xGetText,ems_system_status,dashboard_status,System Status
+EMS_Dashboard,5,Verify Navigation Menu,xUI,xWaitFor,ems_navigation_menu,,Element found
+EMS_Dashboard,6,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_EnergyMonitor,1,Login Reuse,xReuse,EMS_Login,,,
+EMS_EnergyMonitor,2,Click Energy Monitoring,xUI,xClick,ems_monitoring_menu,,Clicked element
+EMS_EnergyMonitor,3,Wait for Monitoring Page,xUI,xWaitFor,ems_monitoring_page,,Element found
+EMS_EnergyMonitor,4,Verify Real-time Data,xUI,xGetText,ems_realtime_data,monitoring_status,Real-time Data
+EMS_EnergyMonitor,5,Verify Energy Consumption Chart,xUI,xWaitFor,ems_consumption_chart,,Element found
+EMS_EnergyMonitor,6,Verify Power Usage,xUI,xGetText,ems_power_usage,monitoring_status,Power Usage
+EMS_EnergyMonitor,7,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_Alerts,1,Login Reuse,xReuse,EMS_Login,,,
+EMS_Alerts,2,Click Alerts Menu,xUI,xClick,ems_alerts_menu,,Clicked element
+EMS_Alerts,3,Wait for Alerts Page,xUI,xWaitFor,ems_alerts_page,,Element found
+EMS_Alerts,4,Verify Alert List,xUI,xWaitFor,ems_alert_list,,Element found
+EMS_Alerts,5,Click Create Alert,xUI,xClick,ems_create_alert_button,,Clicked element
+EMS_Alerts,6,Wait for Alert Form,xUI,xWaitFor,ems_alert_form,,Element found
+EMS_Alerts,7,Fill Alert Name,xUI,xType,ems_alert_name;ems_alert_name_field,,Text entered
+EMS_Alerts,8,Fill Alert Threshold,xUI,xType,ems_alert_threshold;ems_alert_threshold_field,,Text entered
+EMS_Alerts,9,Click Save Alert,xUI,xClick,ems_save_alert_button,,Clicked element
+EMS_Alerts,10,Verify Alert Created,xUI,xGetText,ems_alert_success,alert_status,Alert created successfully
+EMS_Alerts,11,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_Reports,1,Login Reuse,xReuse,EMS_Login,,,
+EMS_Reports,2,Click Reports Menu,xUI,xClick,ems_reports_menu,,Clicked element
+EMS_Reports,3,Wait for Reports Page,xUI,xWaitFor,ems_reports_page,,Element found
+EMS_Reports,4,Click Generate Report,xUI,xClick,ems_generate_report_button,,Clicked element
+EMS_Reports,5,Wait for Report Form,xUI,xWaitFor,ems_report_form,,Element found
+EMS_Reports,6,Select Report Type,xUI,xSelect,ems_report_type_dropdown;ems_energy_report,,Option selected
+EMS_Reports,7,Set Date Range,xUI,xType,ems_start_date;ems_start_date_field,,Text entered
+EMS_Reports,8,Set End Date,xUI,xType,ems_end_date;ems_end_date_field,,Text entered
+EMS_Reports,9,Click Generate,xUI,xClick,ems_generate_button,,Clicked element
+EMS_Reports,10,Wait for Report,xUI,xWaitFor,ems_report_result,,Element found
+EMS_Reports,11,Verify Report Generated,xUI,xGetText,ems_report_success,report_status,Report generated successfully
+EMS_Reports,12,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_Security,1,Open Browser,xUI,xOpenBrowser,ems_browser,,Browser opened
+EMS_Security,2,Navigate to EMS,xUI,xNavigate,ems_base_url,,Navigated to URL
+EMS_Security,3,Check HTTPS,xUI,xGetCurrentUrl,security_status,ems_https_url,Contains https
+EMS_Security,4,Check Security Headers,xUI,xGetResponseHeaders,ems_security_headers,,Headers retrieved
+EMS_Security,5,Verify Security Headers,xUI,xAssertContains,ems_security_headers;ems_expected_headers,security_status,Security headers present
+EMS_Security,6,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_Performance,1,Open Browser,xUI,xOpenBrowser,ems_browser,,Browser opened
+EMS_Performance,2,Start Performance Timer,xUI,xStartTimer,performance_timer,,Timer started
+EMS_Performance,3,Navigate to EMS,xUI,xNavigate,ems_base_url,,Navigated to URL
+EMS_Performance,4,Wait for Page Load,xUI,xWaitFor,ems_login_form,,Element found
+EMS_Performance,5,End Performance Timer,xUI,xEndTimer,performance_timer;performance_result,,Timer ended
+EMS_Performance,6,Verify Load Time,xUI,xAssertLessThan,performance_result;ems_max_load_time,performance_status,Load time acceptable
+EMS_Performance,7,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_Integration,1,Open Browser,xUI,xOpenBrowser,ems_browser,,Browser opened
+EMS_Integration,2,Start API Monitoring,xUI,xStartAPIMonitoring,api_monitor,,Monitoring started
+EMS_Integration,3,Navigate to EMS,xUI,xNavigate,ems_base_url,,Navigated to URL
+EMS_Integration,4,Login to System,xUI,xType,ems_admin_user;ems_username_field,,Text entered
+EMS_Integration,5,Enter Password,xUI,xType,ems_admin_password;ems_password_field,,Text entered
+EMS_Integration,6,Submit Login,xUI,xClick,ems_login_button,,Clicked element
+EMS_Integration,7,Wait for Dashboard,xUI,xWaitFor,ems_dashboard_element,,Element found
+EMS_Integration,8,Stop API Monitoring,xUI,xStopAPIMonitoring,api_monitor;api_count,,Monitoring stopped
+EMS_Integration,9,Verify API Calls,xUI,xAssertGreaterThan,api_count;ems_min_api_calls,integration_status,API calls detected
+EMS_Integration,10,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_Accessibility,1,Open Browser,xUI,xOpenBrowser,ems_browser,,Browser opened
+EMS_Accessibility,2,Navigate to EMS,xUI,xNavigate,ems_base_url,,Navigated to URL
+EMS_Accessibility,3,Check Page Title,xUI,xGetTitle,accessibility_status,ems_page_title,Energy Management System
+EMS_Accessibility,4,Check ARIA Labels,xUI,xWaitFor,ems_aria_labeled_elements,,Element found
+EMS_Accessibility,5,Check Form Structure,xUI,xWaitFor,ems_form_element,,Element found
+EMS_Accessibility,6,Verify Alt Text,xUI,xWaitFor,ems_alt_text_elements,,Element found
+EMS_Accessibility,7,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_Responsive,1,Open Browser,xUI,xOpenBrowser,ems_browser,,Browser opened
+EMS_Responsive,2,Set Mobile Viewport,xUI,xSetViewport,ems_mobile_width;ems_mobile_height,,Viewport set
+EMS_Responsive,3,Navigate to EMS,xUI,xNavigate,ems_base_url,,Navigated to URL
+EMS_Responsive,4,Verify Mobile Layout,xUI,xWaitFor,ems_login_form,,Element found
+EMS_Responsive,5,Set Tablet Viewport,xUI,xSetViewport,ems_tablet_width;ems_tablet_height,,Viewport set
+EMS_Responsive,6,Verify Tablet Layout,xUI,xWaitFor,ems_login_form,,Element found
+EMS_Responsive,7,Set Desktop Viewport,xUI,xSetViewport,ems_desktop_width;ems_desktop_height,,Viewport set
+EMS_Responsive,8,Verify Desktop Layout,xUI,xWaitFor,ems_login_form,,Element found
+EMS_Responsive,9,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_XSSProtection,1,Open Browser,xUI,xOpenBrowser,ems_browser,,Browser opened
+EMS_XSSProtection,2,Navigate to EMS Login,xUI,xNavigate,ems_base_url;ems_login_path,,Navigated to URL
+EMS_XSSProtection,3,Type XSS Payload,xUI,xType,ems_xss_payload;ems_username_field,,Text entered
+EMS_XSSProtection,4,Type Password,xUI,xType,ems_admin_password;ems_password_field,,Text entered
+EMS_XSSProtection,5,Submit Form,xUI,xClick,ems_login_button,,Clicked element
+EMS_XSSProtection,6,Wait for Response,xUI,xWaitFor,ems_error_message,,Element found
+EMS_XSSProtection,7,Verify XSS Protection,xUI,xGetText,ems_error_message,xss_protection_status,Invalid credentials
+EMS_XSSProtection,8,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_UserManagement,1,Login Reuse,xReuse,EMS_Login,,,
+EMS_UserManagement,2,Click User Management,xUI,xClick,ems_user_management_menu,,Clicked element
+EMS_UserManagement,3,Wait for User Management Page,xUI,xWaitFor,ems_user_management_page,,Element found
+EMS_UserManagement,4,Click Add User,xUI,xClick,ems_add_user_button,,Clicked element
+EMS_UserManagement,5,Wait for Add User Form,xUI,xWaitFor,ems_add_user_form,,Element found
+EMS_UserManagement,6,Fill User Name,xUI,xType,ems_new_user_name;ems_user_name_field,,Text entered
+EMS_UserManagement,7,Fill User Email,xUI,xType,ems_new_user_email;ems_user_email_field,,Text entered
+EMS_UserManagement,8,Select User Role,xUI,xSelect,ems_user_role_dropdown;ems_operator_role,,Option selected
+EMS_UserManagement,9,Click Save User,xUI,xClick,ems_save_user_button,,Clicked element
+EMS_UserManagement,10,Verify User Created,xUI,xGetText,ems_user_success,user_management_status,User created successfully
+EMS_UserManagement,11,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_DataVisualization,1,Login Reuse,xReuse,EMS_Login,,,
+EMS_DataVisualization,2,Click Data Visualization,xUI,xClick,ems_visualization_menu,,Clicked element
+EMS_DataVisualization,3,Wait for Visualization Page,xUI,xWaitFor,ems_visualization_page,,Element found
+EMS_DataVisualization,4,Verify Energy Chart,xUI,xWaitFor,ems_energy_chart,,Element found
+EMS_DataVisualization,5,Verify Power Chart,xUI,xWaitFor,ems_power_chart,,Element found
+EMS_DataVisualization,6,Verify Consumption Chart,xUI,xWaitFor,ems_consumption_chart,,Element found
+EMS_DataVisualization,7,Click Chart Legend,xUI,xClick,ems_chart_legend,,Clicked element
+EMS_DataVisualization,8,Verify Chart Interaction,xUI,xWaitFor,ems_chart_tooltip,,Element found
+EMS_DataVisualization,9,Close Browser,xUI,xCloseBrowser,,,Browser closed
+EMS_ErrorHandling,1,Open Browser,xUI,xOpenBrowser,ems_browser,,Browser opened
+EMS_ErrorHandling,2,Navigate to Invalid URL,xUI,xNavigate,ems_base_url;ems_invalid_path,,Navigated to URL
+EMS_ErrorHandling,3,Wait for Error Page,xUI,xWaitFor,ems_error_page,,Element found
+EMS_ErrorHandling,4,Verify Error Message,xUI,xGetText,ems_error_message,error_handling_status,Page not found
+EMS_ErrorHandling,5,Click Back to Home,xUI,xClick,ems_back_home_button,,Clicked element
+EMS_ErrorHandling,6,Verify Redirect,xUI,xWaitFor,ems_login_form,,Element found
+EMS_ErrorHandling,7,Close Browser,xUI,xCloseBrowser,,,Browser closed
