@@ -1,0 +1,9 @@
+{
+  "input_files": {
+    "yPlans": ["y/Foxyiz/y1Plans.csv"],
+    "yActions": ["y/Foxyiz/y2Actions.csv"],
+    "yDesigns": ["y/Foxyiz/y3Designs.csv"]
+  }
+}
+
+

@@ -1,5 +1,5 @@
 {
-  "configs": ["y/yPADs_Math.json", "y/yPADs_Mix.json", "y/yPADs_Cogmento.json"],
+  "configs": ["y/yPADs_Math.json", "y/yPADs_Mix.json", "y/yPADs_Cogmento.json", "y/yPADs_Foxyiz.json"],
   "drivers": 
 	{"chrome": "x/chromedriver.exe",
         "firefox": "x/geckodriver.exe",

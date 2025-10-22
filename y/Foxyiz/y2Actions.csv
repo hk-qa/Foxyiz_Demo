@@ -1,0 +1,18 @@
+PlanId,StepId,StepInfo,ActionType,ActionName,Input,Output,Expected
+Foxyiz_Home_Title,1,Open Browser,xSelenium,openBrowser,chrome,,chrome
+Foxyiz_Home_Title,2,Navigate to URL,xSelenium,getUrl,https://foxyiz.com,,https://foxyiz.com
+Foxyiz_Home_Title,3,Get Page Title,xSelenium,getTitle,,,Foxyiz
+
+Foxyiz_Login_Flow,1,Open Browser,xSelenium,openBrowser,chrome,,chrome
+Foxyiz_Login_Flow,2,Navigate to /login,xSelenium,getUrl,https://foxyiz.com/login,,https://foxyiz.com/login
+Foxyiz_Login_Flow,3,Enter username,xSelenium,sendKeys,css:input[name='username'];dUsername,,
+Foxyiz_Login_Flow,4,Enter password,xSelenium,sendKeys,css:input[name='password'];dPassword,,
+Foxyiz_Login_Flow,5,Click Login,xSelenium,click,css:button[type='submit'],,
+Foxyiz_Login_Flow,6,Assert login,xSelenium,waitForVisible,css:.dashboard,,Pass
+
+Foxyiz_Nav_Features,1,Open Browser,xSelenium,openBrowser,chrome,,chrome
+Foxyiz_Nav_Features,2,Navigate to URL,xSelenium,getUrl,https://foxyiz.com,,https://foxyiz.com
+Foxyiz_Nav_Features,3,Click Features,xSelenium,click,css:a[href='/features'],,
+Foxyiz_Nav_Features,4,Wait for Features,xSelenium,waitForVisible,css:h1,,
+
+

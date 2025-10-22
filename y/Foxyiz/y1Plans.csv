@@ -1,0 +1,6 @@
+PlanId,PlanName,DesignId,Run,Tags,Output
+Foxyiz_Home_Title,Verify_Foxyiz_Home_Title,D1,Y,Web,home_title
+Foxyiz_Login_Flow,Verify_Foxyiz_Login_Flow,D1,N,Web,login_status
+Foxyiz_Nav_Features,Verify_Foxyiz_Navigate_Features,D1,Y,Web,features_nav
+
+
